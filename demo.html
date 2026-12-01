@@ -735,7 +735,8 @@ html{touch-action:manipulation}
 .end-btn:disabled{background:var(--chip);color:var(--muted);box-shadow:none}
 .end-btn.armed{background:var(--ink);box-shadow:0 12px 28px rgba(0,0,0,.25)}
 .end-btn.done{background:var(--ok);box-shadow:0 12px 28px color-mix(in srgb,var(--ok) 32%,transparent)}
-.wclock{position:fixed;z-index:25;top:calc(env(safe-area-inset-top, 0px) + 6px);left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:7px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:6px 12px 6px 10px;box-shadow:0 6px 18px rgba(0,0,0,.10);font-family:var(--f-display);font-stretch:112%;font-weight:900;font-size:16px;font-variant-numeric:tabular-nums;pointer-events:none}
+.wclock{position:fixed;z-index:25;top:calc(env(safe-area-inset-top, 0px) + 46px);left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:7px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:6px 12px 6px 10px;box-shadow:0 6px 18px rgba(0,0,0,.10);font-family:var(--f-display);font-stretch:112%;font-weight:900;font-size:16px;font-variant-numeric:tabular-nums;pointer-events:none}
+/* fica um pouco abaixo da ilha: a faixa de cima da tela o iPhone desfoca ao rolar (iOS 26) */
 .wclock[hidden]{display:none}
 .wclock{overflow:hidden}
 .wclock .wp{font-size:12.5px;font-weight:800;color:var(--muted);padding-left:8px;border-left:1px solid var(--line);font-variant-numeric:tabular-nums}
