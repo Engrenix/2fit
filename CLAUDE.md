@@ -64,3 +64,10 @@ App de treino do casal (Júnior e Thai). O app inteiro é um arquivo só (HTML, 
 - Barra de status do iPhone: o Safari escolhe a cor quando a página carrega e não troca depois. Por isso, no site hospedado, ir pra uma tela de outra cor (`TOP_COLOR`) recarrega a página já nessa tela, vindo do cache do service worker (rápido e offline). Ficha e painel têm a mesma cor e trocam sem recarregar.
 - Offline: `sw.js` guarda o app no celular e serve tudo primeiro do cache, atualizando em segundo plano. A `VERSAO` no `sw.js` precisa subir a cada mudança, senão o iPhone pode continuar mostrando a versão antiga: o `tools/build.py` já faz isso. Se mudar outro arquivo sem rodar o build (ícone, manifest), suba à mão.
 - O repositório pode ser público: não coloque aqui detalhes pessoais além do necessário pro treino.
+
+## A fazer
+
+Levantado em 28/12/2026. Ao concluir um item, apague a linha daqui.
+
+- [ ] A revisão da ficha da Thai estava marcada para a semana de 10/12/2026 e não há versão depois da v3 em `docs/fichas/`: ver com o Junior se já pode fazer.
+- [ ] A ficha v4 do Junior pede revisão depois de 1 a 2 semanas de uso: perguntar como foi.
